@@ -1,6 +1,6 @@
 # Retarget 
 Retarget it's a Fork of Expy Kit (https://github.com/pKrime/Expy-Kit) and Animaide (https://github.com/aresdevo/animaide) since v2.0.0 with many new feature (COMPATIBLE ONLY WITH BLENDER 5 AND HIGHER VERSIONS).
-It is a retargeting tool, with many presets (Mixamo, Unreal, Vroid, MMD etc.) to make the task easier. You can add your own preset in the N-panel
+It is a retargeting tool, with many presets (Mixamo, Unreal, Vroid, MMD, Auto Rig Pro, Rigify, CloudRig, etc.) to make the task easier. You can add your own preset in the N-panel
 
 # TUTO
 - https://www.youtube.com/playlist?list=PLdUXkJ3Y-ZqGYr9qKwNFjUItzbfWL3Has
@@ -66,9 +66,9 @@ It can be found in the context menu (right click)
 
 # CleanUp
 
- - Adjust Animation
+ - Adjust Animation (performs the mirror/reversed version of the action, etc..)
  - Fix The Foot
- - Clean Fcurves
+ - Clean Fcurves, Delete empty Fcurve and unnecessary keyframes
 
 # Rigging
 
@@ -78,18 +78,18 @@ It can be found in the context menu (right click)
 
 # CloudRig
 
- - Humanoid Rig to CloudRig (CloudRig addon must be installled)
- - Bind to Active CloudRig Metarig (CloudRig addon must be installled)
+ - Humanoid Rig to CloudRig (convert any humanoid rig to CloudRig) (CloudRig addon must be installed)
+ - Bind to Active CloudRig Metarig (Any rig to CloudRig) (CloudRig addon must be installed)
 
 # Rigify
 
- - Extract Metarig (convert any humanoid rig to rigify)(Rigify addon must be activated)
- - Bind to Active Metarig (Any rig to Rigify)
+ - Extract Metarig (convert any humanoid rig to Rigify) (Rigify addon must be activated)
+ - Bind to Active Metarig (Any rig to Rigify) Rigify addon must be activated)
  - Rigify Game Friendly
 
 
 # Action Manager
-For managing actions in Blend files and the Asset Library. It offers 5 modes; see this tutorial for more information. https://www.youtube.com/watch?v=HlopX-kV9HI
+For managing actions in Blend files and in the Asset Library. It offers 5 modes; see this tutorial for more information. https://www.youtube.com/watch?v=HlopX-kV9HI
 
 # FAQ
 
